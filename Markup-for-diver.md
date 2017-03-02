@@ -5,14 +5,14 @@
 3. [Dumping a checkbox/radiobutton field](https://github.com/raul1991/diver.js/wiki/_new#dumping-a-normal-checkboxradiobutton-field)
 4. Dumping a field into a corresponding json property.
 
-# Dumping an input field
+### Dumping an input field
 This field will be dumped to the root of the json since we have not specified the group to dump this in.
 
 > ```html
 <input type="text" name="first_name" placeholder="First Name" value="cafebabe">
 ```
 
-# Dumping a select field.
+### Dumping a select field.
 This field will be dumped to the root of the json since we have not specified the group to dump this in.
 
 > ```html 
@@ -22,7 +22,7 @@ This field will be dumped to the root of the json since we have not specified th
     <option>Maybach</option>
 </select>```
 
-# Dumping a normal checkbox/radiobutton field
+### Dumping a normal checkbox/radiobutton field
 This field will be dumped as a boolean variable in the json root since no group has been specified.
 
 ```html
