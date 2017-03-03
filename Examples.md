@@ -21,3 +21,10 @@ This field will be dumped as a boolean variable in the json root since no group 
 ```html
 <input type="checkbox" name="isChecked">
 ```
+
+### Dumping a field inside a group in the json
+This field will be dumped as a boolean variable in the json inside the 'foo.bar' property inside the root of json.
+
+```html
+<input type="checkbox" name="isChecked" group="foo.bar">
+```
