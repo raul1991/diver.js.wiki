@@ -32,3 +32,5 @@ gets dumped as
    }
 }
 ```
+
+Jump to the [Examples](https://github.com/raul1991/diver.js/wiki/Examples) wiki for more info.
