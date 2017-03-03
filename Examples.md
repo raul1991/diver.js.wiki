@@ -1,5 +1,3 @@
-# Examples
-
 1. [Dumping an input field](https://github.com/raul1991/diver.js/wiki/_new#dumping-an-input-field)
 2. [Dumping a select field](https://github.com/raul1991/diver.js/wiki/_new#dumping-a-select-field)
 3. [Dumping a checkbox/radiobutton field](https://github.com/raul1991/diver.js/wiki/_new#dumping-a-normal-checkboxradiobutton-field)
