@@ -1,6 +1,6 @@
 # What does it do ?
 
-Creating a rest based app requires you send data to your server in json or xml (most likely). Well you know when the data is huge on the client side you often tend to create the json yourself most of the time. What if you just had to tweak in your html and all the hierarchical json structure with the values would be created magically for you. Interesting ?
+Creating a rest based app requires you to send data to your server in json or xml (most likely). Well you know when the data is huge on the client side you tend to create the json yourself most of the time by writing a lot of boiler plate code. What if you just had to tweak in your html and the hierarchical json with the values would be created magically for you. Interesting ?
 
 So basically diver does all that for you.
 
