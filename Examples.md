@@ -1,8 +1,3 @@
-1. [Dumping an input field](https://github.com/raul1991/diver.js/wiki/_new#dumping-an-input-field)
-2. [Dumping a select field](https://github.com/raul1991/diver.js/wiki/_new#dumping-a-select-field)
-3. [Dumping a checkbox/radiobutton field](https://github.com/raul1991/diver.js/wiki/_new#dumping-a-normal-checkboxradiobutton-field)
-4. Dumping a field into a corresponding json property.
-
 ### Dumping an input field
 This field will be dumped to the root of the json since we have not specified the group to dump this in.
 
